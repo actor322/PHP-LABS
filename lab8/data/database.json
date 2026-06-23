@@ -1,0 +1,26 @@
+{
+    "users": [
+        {
+            "id": 1,
+            "username": "Freak1",
+            "password": "$2y$10$NS8TijHxT.VOq11TWmcz4.3JH5Lb8n6iQ\/RpDlUVf4qdVkJA3Rk1e",
+            "created_at": "2026-06-24 00:33:38"
+        }
+    ],
+    "messages": [
+        {
+            "id": 1,
+            "username": "Freak1",
+            "message": "soska1",
+            "user_id": 1,
+            "created_at": "2026-06-24 00:34:12"
+        },
+        {
+            "id": 2,
+            "username": "Freak1",
+            "message": "soska",
+            "user_id": 1,
+            "created_at": "2026-06-24 00:36:14"
+        }
+    ]
+}
